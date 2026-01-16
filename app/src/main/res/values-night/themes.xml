@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PMDMT3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorPrimaryVariant">@color/green</item>
+        <item name="colorSecondary">@color/green</item>
+
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.PMDMT3" parent="Base.Theme.PMDMT3" />
+
+    <style name="EstiloCircular">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <color name="colorTextoTitulo">#FFFFFF</color>
+</resources>
